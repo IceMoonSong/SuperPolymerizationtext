@@ -5,3 +5,8 @@
 
 详情页：
 🌐[《超融合！三部曲》](https://icemoonsong.github.io/SuperPolymerizationtext/)
+
+<details>
+<summary>点击展开</summary>
+特别感谢“消失の冴月麟”同学，是他提供了超格式塔的灵感
+</details>
